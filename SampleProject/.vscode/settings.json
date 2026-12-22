@@ -1,0 +1,4 @@
+{
+  "lldb.adapterPath": "${workspaceFolder}/dap_filter.py",
+	"editor.suggestSelection": "recentlyUsedByPrefix"
+}
